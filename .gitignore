@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Model files
+*.h5
+*.pth
+*.keras
+
+# Dataset
+Data/
+
+# Environment variables
+.env
+
+# ZIP files
+*.zip
